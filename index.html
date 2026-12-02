@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eeecf6">
+<title>Дария — контент-продюсер в Астане</title>
+<meta name="description" content="Консультации, продюсирование личного бренда и контент для бизнеса: стратегия, сценарии, съёмка и монтаж. Астана.">
+<link rel="canonical" href="https://yessenaliev.github.io/dariya-preview-qy8pw/">
+<meta property="og:url" content="https://yessenaliev.github.io/dariya-preview-qy8pw/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_KZ">
+<meta property="og:title" content="Дария — контент-продюсер в Астане">
+<meta property="og:description" content="Консультации, продюсирование личного бренда и контент для бизнеса.">
+<meta property="og:image" content="https://yessenaliev.github.io/dariya-preview-qy8pw/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Дария, контент-продюсер", "telephone": "+77013502353", "areaServed": "Астана", "address": {"@type": "PostalAddress", "addressLocality": "Астана", "addressCountry": "KZ"}, "sameAs": ["https://www.instagram.com/dariya_yessenali/"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Индивидуальная консультация"}, "priceSpecification": {"@type": "PriceSpecification", "minPrice": 40000, "priceCurrency": "KZT"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Контент-продюсирование личного бренда"}, "priceSpecification": {"@type": "PriceSpecification", "minPrice": 300000, "priceCurrency": "KZT"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Контент-продюсирование для бизнеса"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@150..700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14121f;--soft:#4d4a63;--blue:#3a2cf0;--coral:#ff6a4d;--line:rgba(20,18,31,.12);--glass:rgba(255,255,255,.58);
+--font:"Geologica","Segoe UI",system-ui,sans-serif;--out:cubic-bezier(.2,.8,.1,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#eeecf6;-webkit-text-size-adjust:100%}
+body{font:300 17px/1.6 var(--font);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+#bg{position:fixed;inset:0;width:100vw;height:100lvh;z-index:-2;background:radial-gradient(60% 60% at 80% 20%,#d5c9ff,transparent),radial-gradient(60% 60% at 10% 90%,#ffd9c7,transparent),#eeecf6}
+
+header{position:fixed;inset:0 0 auto;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(18px,4vw,56px)}
+.logo{font-weight:600;font-size:19px;letter-spacing:-.02em;text-decoration:none;padding:10px 18px;border-radius:99px;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border:0;border-radius:99px;background:var(--glass);box-shadow:inset 0 0 0 1px rgba(255,255,255,.8);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);font:500 15px var(--font);color:var(--ink);text-decoration:none;cursor:pointer;overflow:hidden;position:relative;isolation:isolate;transition:color .45s,box-shadow .45s}
+.pill::before{content:"";position:absolute;z-index:-1;left:var(--mx,50%);top:var(--my,50%);width:640px;height:640px;border-radius:50%;background:var(--blue);transform:translate(-50%,-50%) scale(0);transition:transform .75s var(--out)}
+.pill:hover::before,.pill:focus-visible::before{transform:translate(-50%,-50%) scale(1)}
+.pill:hover,.pill:focus-visible{color:#fff}
+.pill.solid{background:var(--ink);color:#fff;box-shadow:0 18px 40px -18px rgba(20,18,31,.7)}
+
+/* одно окно с кадром: плывёт и меняется на всей странице */
+#lens{position:fixed;left:0;top:0;z-index:1;pointer-events:none;overflow:hidden;border-radius:36px;color:#fff;background:#2a2740;box-shadow:0 70px 130px -50px rgba(52,35,130,.55),0 0 0 7px rgba(255,255,255,.45);will-change:transform,width,height,opacity}
+#photo,#fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#lens::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,9,28,.45),transparent 28%,transparent 40%,rgba(12,9,28,.72))}
+.scene{position:absolute;inset:0;z-index:2;opacity:0;visibility:hidden;container-type:size}
+.bk{position:absolute;width:26px;height:26px;border:0 solid #fff}
+.bk:nth-of-type(1){left:6cqw;top:4cqh;border-width:1.5px 0 0 1.5px;border-radius:10px 0 0}
+.bk:nth-of-type(2){right:6cqw;top:4cqh;border-width:1.5px 1.5px 0 0;border-radius:0 10px 0 0}
+.bk:nth-of-type(3){left:6cqw;bottom:4cqh;border-width:0 0 1.5px 1.5px;border-radius:0 0 0 10px}
+.bk:nth-of-type(4){right:6cqw;bottom:4cqh;border-width:0 1.5px 1.5px 0;border-radius:0 0 10px}
+.tc{position:absolute;left:0;right:0;top:calc(4cqh + 4px);display:flex;justify-content:center;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums}
+.tc i{width:8px;height:8px;border-radius:50%;background:var(--coral);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.say{position:absolute;left:9cqw;right:9cqw;bottom:10cqh;text-align:center;font-weight:300;font-size:clamp(19px,7.6cqw,32px);line-height:1.25;letter-spacing:-.02em;transition:opacity .55s,filter .55s,transform .55s}
+.say.out{opacity:0;filter:blur(14px);transform:translateY(16px)}
+.title{position:absolute;left:8cqw;top:6cqh;font-size:clamp(16px,5cqmin,23px);font-weight:400}
+.chip{position:absolute;left:0;top:0;white-space:nowrap;padding:.7em 1.1em;border-radius:99px;font-size:clamp(12px,4cqmin,17px);font-weight:400;background:rgba(255,255,255,.88);color:var(--ink);box-shadow:0 14px 30px -14px rgba(0,0,0,.5);will-change:transform;transition:background .5s,color .5s}
+.chip.done{background:var(--blue);color:#fff}
+
+.panel{position:absolute;left:4cqw;right:4cqw;bottom:3cqh;border-radius:24px;background:rgba(18,14,38,.52);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+.caption{position:absolute;left:8cqw;right:8cqw;top:30cqh;font-weight:500;font-size:clamp(18px,7.2cqw,30px);line-height:1.35;text-align:center;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.caption span{display:inline-block;margin:0 .13em;transition:opacity .35s,transform .45s cubic-bezier(.2,1.4,.4,1),filter .35s}
+.caption span:not(.on){opacity:.18;filter:blur(3px);transform:translateY(7px)}
+.tracks{height:34cqh;padding:2cqh 4cqw;display:flex;flex-direction:column;gap:1.4cqh}
+.track{flex:1;display:grid;grid-template-columns:21cqw 1fr;align-items:center;font-size:clamp(10px,3.3cqw,13px)}
+.lane{position:relative;height:100%;max-height:28px}
+.clip{position:absolute;top:0;bottom:0;border-radius:7px;transform-origin:left}
+.playhead{position:absolute;top:1.5cqh;bottom:1.5cqh;width:2px;background:#fff;box-shadow:0 0 12px #fff}
+.system{height:56cqh;padding:3cqh 4cqw;display:flex;flex-direction:column;gap:2cqh}
+.cal{flex:1;display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:repeat(4,1fr);gap:1.2cqmin}
+.cal i{border-radius:1.6cqmin;background:rgba(255,255,255,.12);transition:background .5s}
+.cal i.a{background:#9d93ff}.cal i.b{background:#ffd0b8}.cal i.c{background:var(--coral)}
+.legend{display:flex;gap:4cqw;font-size:clamp(11px,3.3cqmin,13px)}
+.legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--k)}
+.curve{width:100%;height:11cqh;overflow:visible}
+.path{position:absolute;left:11cqw;right:8cqw;top:12cqh;bottom:8cqh;display:flex;flex-direction:column;justify-content:space-between}
+.path::before,.path::after{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:2px;background:rgba(255,255,255,.25)}
+.path::after{background:linear-gradient(#fff,var(--coral));transform-origin:top;transform:scaleY(var(--p,0))}
+.node{position:relative;z-index:1;display:flex;align-items:center;gap:20px;font-size:clamp(17px,6.4cqmin,30px);font-weight:300;opacity:.45;transition:opacity .5s;text-shadow:0 2px 18px rgba(0,0,0,.7)}
+.node::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;background:#6d6a82;transition:box-shadow .5s,background .5s}
+.node.on{opacity:1}.node.on::before{background:#fff;box-shadow:0 0 0 8px rgba(255,255,255,.2)}
+.msgs{position:absolute;inset:7cqh 6cqw;display:flex;flex-direction:column;justify-content:flex-end;gap:2cqh}
+.msg{max-width:86%;padding:.8em 1.1em;border-radius:22px 22px 22px 6px;background:rgba(255,255,255,.93);color:var(--ink);font-size:clamp(13px,4.1cqmin,17px);line-height:1.45}
+.msg:nth-child(even){align-self:flex-end;border-radius:22px 22px 6px 22px;background:#e4e0ff}
+.compose{position:absolute;inset:auto 6cqw 6cqh;display:flex;flex-direction:column;gap:10px}
+.compose small{font-size:14px;align-self:flex-end}
+.bubble{align-self:flex-end;max-width:92%;background:var(--blue);padding:1em 1.2em;border-radius:24px 24px 6px 24px;font-size:clamp(15px,5cqmin,20px);font-weight:400;transition:transform .45s cubic-bezier(.2,1.5,.4,1),filter .3s}
+.bubble.bump{transform:scale(.93);filter:blur(3px)}
+
+/* главы без фонов и границ */
+main{position:relative;z-index:2}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);list-style:none}
+.ch{min-height:130vh;display:flex;align-items:center;padding:100px clamp(18px,7vw,120px)}
+.copy{width:min(540px,45vw)}
+.ch.r{justify-content:flex-end}
+.ch.hero{min-height:112vh;min-height:112svh}
+#request{min-height:100vh;min-height:100svh}
+h1,h2{font-weight:250;letter-spacing:-.045em;line-height:1.04}
+h1{font-size:clamp(40px,5.8vw,94px)}
+h2{font-size:clamp(33px,4.1vw,66px)}
+.lead{font-size:clamp(17px,1.35vw,20px);color:var(--soft);margin-top:26px;max-width:47ch}
+.w{display:inline-block;will-change:transform,opacity,filter}
+.f{will-change:transform,opacity,filter}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.price{display:block;margin-top:30px;font-weight:500;font-size:clamp(28px,2.8vw,44px);letter-spacing:-.035em;line-height:1.3;background:linear-gradient(100deg,var(--ink) 25%,var(--blue) 43%,var(--coral) 55%,var(--ink) 75%);background-size:230% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 9s linear infinite}
+.price.small{font-size:clamp(21px,1.9vw,29px)}
+@keyframes sheen{to{background-position:-230% 0}}
+.list{list-style:none;margin-top:28px}
+.list li{padding:14px 0;border-top:1px solid var(--line);color:var(--soft)}
+.list b{color:var(--ink);font-weight:500}
+.big{font-size:clamp(32px,4.6vw,74px);font-weight:200;line-height:1.2;letter-spacing:-.045em}
+.steps{list-style:none;margin-top:12px}
+.steps li{padding:5vh 0}
+.steps h3{font-weight:400;font-size:clamp(22px,2vw,30px);letter-spacing:-.02em}
+.steps p{color:var(--soft);margin-top:6px;max-width:40ch}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;padding:23px 0;font-size:20px;font-weight:400}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:200;font-size:32px;line-height:.9;transition:rotate .5s var(--out)}
+details[open] summary::after{rotate:135deg}
+details p{padding:0 0 22px;color:var(--soft)}
+:root{interpolate-size:allow-keywords}
+::details-content{height:0;overflow:clip;transition:height .55s var(--out),content-visibility .55s allow-discrete}
+details[open]::details-content{height:auto}
+
+/* лента кадров */
+.reel{display:block;min-height:150vh;padding:16vh 0;overflow:hidden}
+.reel .head{padding:0 clamp(18px,7vw,120px) 7vh;max-width:900px}
+.strip{display:flex;gap:18px;width:max-content;will-change:transform;margin-bottom:18px;-webkit-mask-image:none}
+.shot{width:clamp(150px,19vw,290px);aspect-ratio:3/4;border-radius:28px;overflow:hidden;background:#d8d4ee;will-change:transform}
+.shot img{width:100%;height:100%;object-fit:cover;transform:scale(1.22);will-change:transform}
+.reel .tag{padding:3vh clamp(18px,7vw,120px) 0;color:var(--soft);font-size:15px}
+
+fieldset{border:0;margin-top:32px}
+legend{color:var(--soft);margin-bottom:12px;float:left;width:100%}
+.opts{clear:both;display:flex;flex-wrap:wrap;gap:9px}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts span{display:block;padding:12px 19px;border-radius:99px;background:var(--glass);box-shadow:inset 0 0 0 1px rgba(255,255,255,.9);cursor:pointer;font-size:15px;font-weight:400;transition:background .45s,color .45s}
+.opts input:checked+span{background:var(--blue);color:#fff}
+.opts input:focus-visible+span{outline:2px solid var(--blue);outline-offset:3px}
+form .pill{margin-top:32px;min-height:62px;padding:0 36px;font-size:17px}
+footer{margin-top:44px;color:var(--soft);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 22px}
+
+#rail{position:fixed;z-index:30;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));translate:-50% 0;display:flex;gap:4px;padding:5px;border-radius:99px;background:var(--glass);box-shadow:0 18px 40px -18px rgba(40,25,100,.5),inset 0 0 0 1px #fff;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);transition:translate .7s var(--out),opacity .5s}
+#rail.hide{translate:-50% 150%;opacity:0;pointer-events:none}
+#rail a{position:relative;z-index:1;padding:9px 17px;border-radius:99px;font-size:14px;font-weight:400;text-decoration:none;white-space:nowrap;transition:color .45s}
+#rail a.on{color:#fff}
+#ink{position:absolute;top:5px;bottom:5px;left:0;width:0;border-radius:99px;background:var(--ink);transition:left .65s cubic-bezier(.3,1.2,.35,1),width .65s cubic-bezier(.3,1.2,.35,1)}
+
+@media(max-width:900px){
+  header{padding:12px 14px;padding-top:calc(12px + env(safe-area-inset-top))}
+  header .pill{min-height:42px;padding:0 17px;font-size:14px}
+  .logo{font-size:17px;padding:7px 15px}
+  .ch,.ch.r{min-height:108svh;align-items:flex-start;justify-content:flex-start;padding:54svh 20px 24px}
+  .ch.hero{min-height:118svh;padding-top:54svh}
+  .ch.flat{min-height:100svh;padding-top:110px}
+  #request{min-height:100svh;padding-top:calc(23svh + 96px);padding-bottom:22px}
+  #request fieldset{margin-top:18px}#request legend{margin-bottom:8px}#request .opts span{padding:9px 14px}
+  #request form .pill{margin-top:20px;min-height:54px;width:100%}#request footer{margin-top:18px}
+  #request h2{font-size:clamp(26px,7.4vw,40px)}
+  .compose small{display:none}
+  .ch.reel{min-height:0;padding:12svh 0}
+  .reel .head{padding:0 20px 5svh}.reel .tag{padding:16px 20px 0}
+  .strip,.shot{gap:12px}.shot{border-radius:20px}
+  .copy{width:100%}
+  h1{font-size:clamp(34px,10vw,54px)}
+  h2{font-size:clamp(30px,8.6vw,46px)}
+  .big{font-size:clamp(29px,8.6vw,44px)}
+  .lead{margin-top:16px;font-size:16px}
+  .row{margin-top:22px}.price{margin-top:20px}
+  #rail a{padding:9px 11px;font-size:13px}
+}
+.lite *{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.lite .logo,.lite .pill:not(.solid),.lite #rail{background-color:rgba(255,255,255,.88)}
+.lite .panel{background:rgba(18,14,38,.8)}
+.lite .w,.lite .f,.lite .scene{filter:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
+</style>
+<noscript><style>#lens,#rail{display:none}.ch,.ch.r{min-height:0}</style></noscript>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header>
+  <a class="logo" href="#top">дария</a>
+  <a class="pill solid" href="#request">Оставить заявку</a>
+</header>
+
+<div id="lens" aria-hidden="true">
+  <canvas id="photo"></canvas>
+  <div class="scene" data-s="rec">
+    <i class="bk"></i><i class="bk"></i><i class="bk"></i><i class="bk"></i>
+    <div class="tc"><i></i><span id="tc">00:00</span></div>
+    <div class="say" id="say">Что мне вообще снимать?</div>
+  </div>
+  <div class="scene" data-s="mind">
+    <div class="title" id="mindTitle">План блога</div>
+    <div class="chip"></div><div class="chip"></div><div class="chip"></div><div class="chip"></div><div class="chip"></div>
+  </div>
+  <div class="scene" data-s="edit">
+    <div class="caption" id="caption"></div>
+    <div class="panel tracks">
+      <div class="track">Сценарий<div class="lane"><i class="clip" style="left:0;width:38%;background:#ffd0b8"></i><i class="clip" style="left:41%;width:30%;background:#ffd0b8"></i></div></div>
+      <div class="track">Кадр<div class="lane"><i class="clip" style="left:8%;width:24%;background:#9d93ff"></i><i class="clip" style="left:35%;width:44%;background:#9d93ff"></i><i class="clip" style="left:82%;width:18%;background:#9d93ff"></i></div></div>
+      <div class="track">Звук<div class="lane"><i class="clip" style="left:0;width:100%;background:repeating-linear-gradient(90deg,#fff 0 2px,transparent 2px 6px)"></i></div></div>
+      <div class="track">Титры<div class="lane"><i class="clip" style="left:12%;width:22%;background:var(--coral)"></i><i class="clip" style="left:48%;width:36%;background:var(--coral)"></i></div></div>
+      <div class="playhead" id="playhead"></div>
+    </div>
+  </div>
+  <div class="scene" data-s="system">
+    <div class="panel system">
+      <div style="font-size:clamp(14px,4cqmin,18px);font-weight:400">Контент-план месяца</div>
+      <div class="cal" id="cal"></div>
+      <svg class="curve" viewBox="0 0 300 60" preserveAspectRatio="none"><path id="line" pathLength="1" d="M0 54 C40 50 55 38 90 42 S140 48 170 30 S225 26 250 16 S285 9 300 3" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" vector-effect="non-scaling-stroke" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+      <div class="legend"><span style="--k:#9d93ff">Reels</span><span style="--k:#ffd0b8">Сторис</span><span style="--k:#ff6a4d">Съёмка</span></div>
+    </div>
+  </div>
+  <div class="scene" data-s="path">
+    <div class="path" id="path"><div class="node">Разбор</div><div class="node">Стратегия</div><div class="node">Съёмка</div><div class="node">Аналитика</div></div>
+  </div>
+  <div class="scene" data-s="voice">
+    <div class="msgs">
+      <div class="msg">Насколько я критичный человек к себе. Я сама захотела к себе на консультацию</div>
+      <div class="msg">Благодарю за проделанную работу, вы мастер</div>
+      <div class="msg">Монтаж классный. Вы у кого обучались?</div>
+      <div class="msg">Классно так вышло 🔥</div>
+    </div>
+  </div>
+  <div class="scene" data-s="send">
+    <div class="compose"><small>Ваше сообщение Дарии</small><div class="bubble" id="bubble"></div></div>
+  </div>
+</div>
+
+<main id="top">
+  <section class="ch hero" data-scene="rec" data-photo="0">
+    <div class="copy">
+      <h1 data-words>Ваш опыт должен быть в кадре</h1>
+      <p class="lead f">Я Дария, контент-продюсер из Астаны. Превращаю знания экспертов и работу компаний в контент. Больше 3 лет с врачами и клиниками.</p>
+      <div class="row f"><a class="pill solid" href="#request">Обсудить задачу</a><a class="pill" href="#consult">Смотреть направления</a></div>
+    </div>
+  </section>
+
+  <section class="ch r" data-scene="mind" data-order="0" data-photo="1">
+    <div class="copy"><p class="big" data-words>Снимать некогда. Что говорить, непонятно. Блог есть, а клиентов из него нет.</p></div>
+  </section>
+
+  <section class="ch" id="consult" data-scene="mind" data-photo="2">
+    <div class="copy">
+      <h2 data-words>Консультация: из хаоса в ясный план</h2>
+      <p class="lead f">Для тех, кто хочет развивать личный бренд, но не знает, как себя позиционировать и о чём снимать. Или уже ведёт блог без нужного результата.</p>
+      <p class="lead f">Вы уходите с точками роста, направлением и рекомендациями, которые сможете внедрить сами.</p>
+      <span class="price f">от 40 000 ₸</span>
+      <div class="row f"><a class="pill solid" href="#request" data-need="консультацию">Записаться на консультацию</a></div>
+    </div>
+  </section>
+
+  <section class="ch r" id="brand" data-scene="edit" data-photo="3">
+    <div class="copy">
+      <h2 data-words>Личный бренд, который звучит вашим голосом</h2>
+      <p class="lead f">Для экспертов, которые хотят узнаваемости и клиентов из блога, но не знают, как раскрыть себя, или всё откладывают съёмки.</p>
+      <p class="lead f">Вместе проходим весь путь: позиционирование, сценарии, создание контента, анализ и корректировка стратегии.</p>
+      <span class="price f">от 300 000 ₸</span>
+      <div class="row f"><a class="pill solid" href="#request" data-need="продюсирование личного бренда">Обсудить личный бренд</a></div>
+    </div>
+  </section>
+
+  <section class="ch" id="business" data-scene="system" data-photo="4">
+    <div class="copy">
+      <h2 data-words>Бизнесу: контент как система</h2>
+      <p class="lead f">Для компаний, которым нужны узнаваемость бренда и клиенты через контент. Под ваши цели, от стратегии до аналитики.</p>
+      <ul class="list f"><li><b>С вашей командой.</b> Веду стратегию и управляю контентом, снимают и монтируют ваши люди.</li><li><b>Под ключ.</b> Весь процесс до публикации, включая съёмку и монтаж, на нашей стороне.</li></ul>
+      <span class="price small f">Стоимость назовём после заявки</span>
+      <div class="row f"><a class="pill solid" href="#request" data-need="продюсирование для бизнеса">Оставить заявку для бизнеса</a></div>
+    </div>
+  </section>
+
+  <section class="ch r" id="way" data-scene="path" data-photo="5">
+    <div class="copy">
+      <h2 data-words>Как идёт работа</h2>
+      <ol class="steps">
+        <li class="f"><h3>Разбор</h3><p>Смотрим ваш профиль, задачу и аудиторию.</p></li>
+        <li class="f"><h3>Стратегия</h3><p>Позиционирование, рубрики, темы и сценарии.</p></li>
+        <li class="f"><h3>Съёмка и монтаж</h3><p>Вашими силами с моим руководством или под ключ.</p></li>
+        <li class="f"><h3>Аналитика</h3><p>Смотрим, что сработало, и корректируем план.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ch reel" id="reel" data-scene="path" data-hide="1" data-photo="5">
+    <div class="head"><h2 data-words>Кадры, из которых складывается доверие</h2></div>
+    <div class="strip" data-dir="-1" data-set="a"></div>
+    <div class="strip" data-dir="1" data-set="b"></div>
+    <p class="tag">Фотографии для настроения: Unsplash.</p>
+  </section>
+
+  <section class="ch" data-scene="voice" data-photo="6">
+    <div class="copy">
+      <h2 data-words>Что пишут после работы</h2>
+      <p class="lead f">Среди направлений, с которыми я работала: трихология, стоматология и колопроктология. В клинике важны согласие пациента, чистый кадр и точные слова.</p>
+      <ul class="sr" id="quotes"></ul>
+    </div>
+  </section>
+
+  <section class="ch r flat" data-scene="voice" data-hide="1" data-photo="6">
+    <div class="copy">
+      <h2 data-words>Перед тем как написать</h2>
+      <div style="margin-top:34px">
+        <details class="f"><summary>Я стесняюсь камеры</summary><p>Начинаем с готового сценария и коротких фраз. Часть роликов можно снять как рабочий процесс, без речи на камеру.</p></details>
+        <details class="f"><summary>Нужна ли дорогая техника?</summary><p>Многое снимается на обычный телефон. Важнее сценарий, свет и звук.</p></details>
+        <details class="f"><summary>Вы гарантируете поток клиентов?</summary><p>Нет: на запись влияют услуга, цена и работа администратора. Я отвечаю за стратегию, контент и разбор цифр.</p></details>
+        <details class="f"><summary>Сколько стоит?</summary><p>Консультация от 40 000 ₸, продюсирование личного бренда от 300 000 ₸. Для бизнеса стоимость назовём после заявки: у всех разные ситуации и объём работы.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="ch" id="request" data-scene="send" data-photo="7">
+    <div class="copy">
+      <h2 data-words>Начнём с вашей задачи</h2>
+      <form id="form" class="f">
+        <fieldset><legend>Кто вы</legend><div class="opts">
+          <label><input type="radio" name="who" value="врач" checked><span>Врач</span></label>
+          <label><input type="radio" name="who" value="эксперт"><span>Эксперт</span></label>
+          <label><input type="radio" name="who" value="представитель клиники"><span>Клиника</span></label>
+          <label><input type="radio" name="who" value="представитель бизнеса"><span>Бизнес</span></label>
+        </div></fieldset>
+        <fieldset><legend>Что нужно</legend><div class="opts">
+          <label><input type="radio" name="need" value="консультацию" checked><span>Консультация</span></label>
+          <label><input type="radio" name="need" value="продюсирование личного бренда"><span>Личный бренд</span></label>
+          <label><input type="radio" name="need" value="продюсирование для бизнеса"><span>Для бизнеса</span></label>
+        </div></fieldset>
+        <button class="pill solid" type="submit">Отправить в WhatsApp</button>
+      </form>
+      <footer><span>Астана</span><a href="https://wa.me/77013502353" rel="noopener">+7 701 350 23 53</a><a href="https://www.instagram.com/dariya_yessenali/" rel="noopener">Instagram</a></footer>
+    </div>
+  </section>
+</main>
+
+<nav id="rail" class="hide" aria-label="Направления">
+  <i id="ink"></i>
+  <a href="#consult">Консультация</a><a href="#brand">Личный бренд</a><a href="#business">Бизнес</a>
+</nav>
+
+<script>
+(() => {
+/* ───── НАСТРОЙКИ: чтобы поставить работы Дарии, замените ссылки на свои файлы, например "media/hero.jpg" ───── */
+const WHATSAPP = "77013502353";
+const U = id => `https://images.unsplash.com/photo-${id}?w=${innerWidth <= 900 ? 750 : 1000}&q=72&fm=jpg&fit=max`;
+const PHOTOS = [               // окно с кадром, по порядку блоков
+  U("1762707222931-365bacad7f90"),  // 0 первый экран
+  U("1683348757495-a479b9cebe75"),  // 1 «что говорить»
+  U("1688380692117-63178554d76d"),  // 2 консультация
+  U("1736289173074-df6009da27c9"),  // 3 личный бренд
+  U("1662837625421-5fd8ed6131a0"),  // 4 бизнес
+  U("1543525469-65b61cc2bc06"),     // 5 процесс
+  U("1756995806415-b6ae38687c50"),  // 6 отзывы
+  U("1620002377514-361a0b352e56")   // 7 заявка
+];
+const GALLERY = {              // лента кадров
+  a: ["1574717025058-2f8737d2e2b7","1585898438831-7c689f5c8ff3","1657470179447-0f5aa16daa91","1736319551446-f5da6d417925","1542744095-fcf48d80b0fd","1757125736482-328a3cdd9743"].map(U),
+  b: ["1672676209731-354a2a305bb3","1614963326505-843868e1d83a","1623854767648-e7bb8009f0db","1580770485090-ccc803e2d4d3","1762707222931-365bacad7f90","1688380692117-63178554d76d"].map(U)
+};
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const clamp = (v,a=0,b=1) => Math.min(b, Math.max(a, v));
+const mix = (a,b,t) => a + (b-a)*t;
+const ease = t => t*t*(3-2*t);
+const reduce = matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+$$("[data-words]").forEach(el => {
+  const text = el.textContent.trim();
+  el.setAttribute("aria-label", text);
+  el.innerHTML = text.split(/\s+/).map(w => `<span class="w" aria-hidden="true">${w}</span>`).join(" ");
+});
+$$(".strip").forEach(s => {
+  const list = GALLERY[s.dataset.set];
+  s.innerHTML = list.concat(list).map(src => `<div class="shot"><img src="${src.replace(/w=\d+/,"w=520")}" alt="" loading="lazy"></div>`).join("");
+});
+
+const lens = $("#lens"), chapters = $$(".ch"), scenes = {};
+$$(".scene").forEach(s => scenes[s.dataset.s] = s);
+const idx = id => chapters.indexOf($(id));
+let W, H, mobile, centers = [], blocks = [], strips = [];
+
+/* поза окна в каждой главе */
+function pose(i, sy) {
+  const ch = chapters[i], name = ch.dataset.scene, o = ch.dataset.hide ? 0 : 1;
+  if (mobile && name === "send") { const h = H*.23; return {x:.5, y:(ch.offsetTop - sy + 78 + h/2)/H, w:W-28, h, r:28, a:0, o}; }
+  if (mobile) {
+    const h = H*.42, w = {rec:h*.78,mind:W-28,edit:h*.8,system:W-28,path:W*.8,voice:W-28,send:W-28}[name];
+    return {x:.5, y:(74 + h/2)/H, w:Math.min(w, W-28), h, r:28, a:0, o};
+  }
+  const right = !ch.classList.contains("r"), maxW = Math.min(W*.40, 620), tall = Math.min(H*.80, 760);
+  const first = ch.dataset.order === "0";
+  const [w,h] = {rec:[tall*.68,tall], mind:[maxW,Math.min(maxW*1.05,H*.74)], edit:[tall*.64,tall], system:[maxW*1.04,H*.76],
+                 path:[maxW*.82,H*.74], voice:[maxW*.94,H*.76], send:[maxW*.9,H*.70]}[name];
+  return {x:right ? .735 : .265, y:.53, w, h, r:first ? 200 : 40, a:{rec:2.5,mind:first?-3.5:0,edit:-2,system:1.5,path:-1.5,voice:2,send:0}[name], o};
+}
+
+function measure() {
+  W = document.documentElement.clientWidth; H = innerHeight; mobile = W <= 900;
+  const end = Math.max(0, document.documentElement.scrollHeight - H);
+  centers = chapters.map((c,i) => i === 0 ? 0 : i === chapters.length-1 ? end : mobile ? c.offsetTop + (c.classList.contains("reel") ? 0 : H*.06) : c.offsetTop + c.offsetHeight/2 - H/2);
+  blocks = $$(".w,.f").map(el => {
+    let y = 0, n = el; while (n) { y += n.offsetTop; n = n.offsetParent; }
+    const order = el.classList.contains("w") ? [...el.parentNode.children].indexOf(el) : 0;
+    return {el, y, h:el.offsetHeight, d:order*14, first:!!el.closest(".hero"), last:!!el.closest("#request"), free:!!el.closest(".flat,.reel")};
+  });
+  strips = $$(".strip").map(s => ({s, dir:+s.dataset.dir, half:s.scrollWidth/2, imgs:[...s.querySelectorAll("img")]}));
+}
+
+/* ───── содержимое окна ───── */
+const phrases = ["Что мне вообще снимать?","На блог нет времени","Кому это будет интересно?","Теперь это стратегия","И кадр, который досматривают"];
+let phrase = 0;
+if (!reduce) setInterval(() => {
+  const say = $("#say"); say.classList.add("out");
+  setTimeout(() => { phrase = (phrase+1) % phrases.length; say.textContent = phrases[phrase]; say.classList.remove("out"); }, 560);
+}, 3000);
+
+const chips = $$(".chip");
+const chaos = [[.06,.15,-8],[.38,.30,7],[.05,.47,4],[.28,.65,-6],[.10,.83,7]];
+const questions = ["О чём говорить?","Совсем нет времени","Стесняюсь камеры","Кому это интересно?","Где клиенты?"];
+const answers = ["Темы из вопросов клиентов","Съёмка блоком по плану","Сценарий и простые фразы","Портрет вашей аудитории","Понятный путь к заявке"];
+function drawMind(k, time) {
+  const w = scenes.mind.clientWidth, h = scenes.mind.clientHeight;
+  $("#mindTitle").style.opacity = k;
+  chips.forEach((c,i) => {
+    const t = ease(clamp(k*1.5 - i*.11)), done = t > .5, text = done ? answers[i] : questions[i];
+    if (c.textContent !== text) { c.textContent = text; c.classList.toggle("done", done); }
+    const cx = Math.min(chaos[i][0]*w, w - c.offsetWidth - 10), cy = chaos[i][1]*h - 18;
+    const x = mix(cx + Math.sin(time*.9 + i*1.7)*10, w*.08, t), y = mix(cy + Math.cos(time*.7 + i*2.3)*10, h*(.23 + i*.142), t);
+    c.style.transform = `translate(${x}px,${y}px) rotate(${chaos[i][2]*(1-t)}deg)`;
+    c.style.filter = `blur(${Math.sin(t*Math.PI)*2.5}px)`;
+  });
+}
+const clips = $$(".clip"), caption = $("#caption");
+caption.innerHTML = "Говорите о деле так, чтобы вас дослушали".split(" ").map(w => `<span>${w}</span>`).join(" ");
+const caps = [...caption.children];
+function drawEdit(near, time) {
+  clips.forEach((c,i) => c.style.transform = `scaleX(${ease(clamp(near*1.9 - i*.1))})`);
+  const t = reduce ? .99 : (time % 6)/6;
+  $("#playhead").style.left = `${25 + t*62}cqw`;
+  caps.forEach((c,i) => c.classList.toggle("on", i <= Math.floor(t*1.25*caps.length)));
+}
+const cal = $("#cal"), plan = "a0b0a0c0b0a0b0a0c0a0b0b0a0b0".split("");
+cal.innerHTML = plan.map(() => "<i></i>").join("");
+const cells = [...cal.children];
+function drawSystem(near, time) {
+  const filled = clamp(near*1.35 - .15)*cells.length;
+  cells.forEach((c,i) => {
+    const cls = i < filled && plan[i] !== "0" ? plan[i] : "";
+    if (c.className !== cls) c.className = cls;
+    c.style.transform = `scale(${1 + Math.max(0, Math.sin(time*2.2 - (i%7)*.55 - Math.floor(i/7)*.4))*.05})`;
+  });
+  $("#line").style.strokeDashoffset = 1 - ease(clamp(near*1.5 - .3));
+}
+const nodes = $$(".node"), msgs = $$(".msg");
+$("#quotes").innerHTML = msgs.map(m => `<li>${m.textContent}</li>`).join("");
+function drawPath(p) { $("#path").style.setProperty("--p", p); nodes.forEach((n,i) => n.classList.toggle("on", p >= i/3 - .04)); }
+function drawVoice(near, time) {
+  msgs.forEach((m,i) => { const t = ease(clamp(near*1.9 - i*.24)); m.style.opacity = t; m.style.transform = `translateY(${(1-t)*70 + Math.sin(time*.8+i)*3}px) scale(${mix(.86,1,t)})`; });
+}
+
+const form = $("#form"), bubble = $("#bubble");
+const message = () => { const d = new FormData(form); return `Здравствуйте, Дария! Я ${d.get("who")}, хочу ${d.get("need")}.`; };
+bubble.textContent = message();
+form.addEventListener("change", () => { bubble.classList.add("bump"); setTimeout(() => { bubble.textContent = message(); bubble.classList.remove("bump"); }, 170); });
+form.addEventListener("submit", e => { e.preventDefault(); location.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message())}`; });
+$$("a[data-need]").forEach(a => a.addEventListener("click", () => { form.querySelector(`input[name="need"][value="${a.dataset.need}"]`).checked = true; bubble.textContent = message(); }));
+$$('a[href^="#"]').forEach(a => a.addEventListener("click", e => {
+  const i = idx(a.getAttribute("href")); e.preventDefault();
+  scrollTo({top: i < 0 ? 0 : centers[i], behavior: reduce ? "auto" : "smooth"});
+}));
+$$(".pill").forEach(p => p.addEventListener("pointermove", e => { const r = p.getBoundingClientRect(); p.style.setProperty("--mx", `${e.clientX-r.left}px`); p.style.setProperty("--my", `${e.clientY-r.top}px`); }));
+
+/* ───── WebGL ───── */
+const noise = `precision mediump float;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+float fb(vec2 p){float v=0.,a=.5;for(int i=0;i<4;i++){v+=a*n(p);p=p*2.03+7.1;a*=.5;}return v;}`;
+function program(canvas, frag, names) {
+  const gl = canvas.getContext("webgl", {antialias:false, powerPreference:"low-power"}); if (!gl) return null;
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
+  const p = gl.createProgram();
+  gl.attachShader(p, sh(gl.VERTEX_SHADER, "attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}"));
+  gl.attachShader(p, sh(gl.FRAGMENT_SHADER, noise + frag)); gl.linkProgram(p);
+  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) return null;
+  gl.useProgram(p);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,3,-1,-1,3]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(p, "p"); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  return {gl, canvas, u:Object.fromEntries(names.map(k => [k, gl.getUniformLocation(p, k)]))};
+}
+function fit(g, scale) {
+  const w = Math.max(1, Math.round(g.canvas.clientWidth*scale)), h = Math.max(1, Math.round(g.canvas.clientHeight*scale));
+  if (g.canvas.width !== w || g.canvas.height !== h) { g.canvas.width = w; g.canvas.height = h; }
+  g.gl.viewport(0,0,w,h); return [w,h];
+}
+
+/* фон: жидкий свет */
+const bg = program($("#bg"), `uniform vec2 R;uniform float T,S;uniform vec3 A,B;
+void main(){vec2 p=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);p.y-=S;
+vec2 q=vec2(fb(p*1.1+T*.05),fb(p*1.1-T*.042+4.));vec2 r=vec2(fb(p+2.*q+T*.032),fb(p+2.*q-T*.028+9.));
+float f=fb(p*.9+2.2*r);vec3 c=vec3(.936,.929,.962);
+c=mix(c,A,smoothstep(.36,.78,f));c=mix(c,B,smoothstep(.50,.86,r.x)*.85);
+float silk=pow(1.-abs(sin((f*2.2+r.y*1.4)*3.14159)),7.);c+=silk*.035;
+gl_FragColor=vec4(c+(h(gl_FragCoord.xy)-.5)*.018,1.);}`, ["R","T","S","A","B"]);
+const tones = [[[.80,.76,1.],[1.,.82,.74]],[[1.,.80,.78],[.84,.80,1.]],[[.74,.84,1.],[.90,.80,1.]],[[1.,.84,.72],[.86,.78,1.]],
+               [[.76,.80,1.],[.74,.93,.92]],[[.88,.79,1.],[.75,.87,1.]],[[.77,.86,1.],[1.,.84,.80]]];
+
+/* если телефон выгрузил графику из памяти, поднимаем страницу заново */
+$$("canvas").forEach(c => { c.addEventListener("webglcontextlost", e => e.preventDefault()); c.addEventListener("webglcontextrestored", () => location.reload()); });
+
+/* окно: фотографии перетекают друг в друга как жидкость */
+const lensGL = program($("#photo"), `uniform sampler2D A,B;uniform vec2 R,SA,SB,M;uniform float P,T;
+vec2 cover(vec2 u,vec2 s){float r=R.x/R.y,i=s.x/s.y;vec2 k=r>i?vec2(1.,i/r):vec2(r/i,1.);return (u-.5)*k+.5;}
+void main(){vec2 u=gl_FragCoord.xy/R;u=(u-.5)/(1.07+.035*sin(T*.25))+.5+M*.018;
+if(P<.001){gl_FragColor=texture2D(A,cover(u,SA));return;}float w=fb(u*3.+vec2(0.,T*.08));float p=smoothstep(0.,1.,clamp(P*2.1-w*.9-(1.-u.y)*.2,0.,1.));
+vec2 d=vec2(fb(u*4.+2.)-.5,fb(u*4.+11.)-.5);float b=sin(p*3.14159);
+vec3 a=texture2D(A,cover(u+d*p*.5,SA)).rgb;vec3 c=texture2D(B,cover(u-d*(1.-p)*.5,SB)).rgb;
+gl_FragColor=vec4(mix(a,c,p)+b*.10*vec3(.7,.65,1.),1.);}`, ["A","B","R","SA","SB","M","P","T"]);
+let tex = [];
+if (lensGL) {
+  const {gl, u} = lensGL;
+  gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true); gl.uniform1i(u.A, 0); gl.uniform1i(u.B, 1);
+  tex = PHOTOS.map(src => {
+    const t = gl.createTexture(), item = {t, w:1, h:1};
+    const upload = data => {
+      gl.bindTexture(gl.TEXTURE_2D, t);
+      data ? gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, data)
+           : gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([64,56,104,255]));
+      [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T].forEach(k => gl.texParameteri(gl.TEXTURE_2D, k, gl.CLAMP_TO_EDGE));
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    };
+    upload(null);
+    const img = new Image(); img.crossOrigin = "anonymous";
+    img.onload = () => { upload(img); item.w = img.naturalWidth; item.h = img.naturalHeight; };
+    img.src = src; return item;
+  });
+} else {
+  const img = document.createElement("img"); img.id = "fallback"; img.alt = ""; $("#photo").replaceWith(img);
+}
+function drawLens(i, t, time, mx, my) {
+  const a = +chapters[i].dataset.photo, b = +chapters[Math.min(i+1, chapters.length-1)].dataset.photo;
+  if (!lensGL) { const f = $("#fallback"), src = PHOTOS[t < .5 ? a : b]; if (f.getAttribute("src") !== src) f.src = src; return; }
+  const {gl, u} = lensGL, [w,h] = fit(lensGL, Math.min(devicePixelRatio, 1.25));
+  gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tex[a].t);
+  gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, tex[b].t);
+  gl.uniform2f(u.R,w,h); gl.uniform2f(u.SA,tex[a].w,tex[a].h); gl.uniform2f(u.SB,tex[b].w,tex[b].h);
+  gl.uniform2f(u.M,mx,-my); gl.uniform1f(u.P, a === b ? 0 : t); gl.uniform1f(u.T, reduce ? 0 : time);
+  gl.drawArrays(gl.TRIANGLES,0,3);
+}
+function drawBg(c, time, y) {
+  if (!bg) return;
+  const {gl, u} = bg, [w,h] = fit(bg, .28), i = Math.floor(c), t = ease(c-i);
+  const a = tones[i % tones.length], b = tones[(i+1) % tones.length];
+  gl.uniform2f(u.R,w,h); gl.uniform1f(u.T, reduce ? 4 : time); gl.uniform1f(u.S, y/H*.22);
+  gl.uniform3fv(u.A, a[0].map((v,k) => mix(v,b[0][k],t))); gl.uniform3fv(u.B, a[1].map((v,k) => mix(v,b[1][k],t)));
+  gl.drawArrays(gl.TRIANGLES,0,3);
+}
+
+/* ───── главный цикл: всё догоняет прокрутку с инерцией ───── */
+const rail = $("#rail"), links = $$("#rail a"), ink = $("#ink");
+let slow = 16, frames = 0;
+let y = scrollY, last = performance.now(), active = -2, px = 0, py = 0, mx = 0, my = 0;
+addEventListener("pointermove", e => { mx = e.clientX/innerWidth - .5; my = e.clientY/innerHeight - .5; }, {passive:true});
+
+function frame(now) {
+  const dt = Math.min(250, now-last); last = now;
+  const k = reduce ? 1 : 1 - Math.pow(.0018, dt/1000);
+  if (Math.abs(scrollY-y) > H*1.5) y = scrollY - Math.sign(scrollY-y)*H*.6;   // после дальнего прыжка не догоняем всю страницу
+  y += (scrollY-y)*k; if (Math.abs(scrollY-y) < .2) y = scrollY;
+  px += (mx-px)*k*.6; py += (my-py)*k*.6;
+  const time = reduce ? 0 : now/1000;
+
+  let i = 0; while (i < centers.length-2 && y >= centers[i+1]) i++;
+  const raw = clamp((y-centers[i])/Math.max(1, centers[i+1]-centers[i]));
+  const t = ease(clamp((raw-.14)/.72)), c = i+t;
+
+  const A = pose(i, y), B = pose(i+1, y), bend = Math.sin(t*Math.PI);
+  const w = mix(A.w,B.w,t)*(1 - bend*(mobile ? .03 : .15)), h = mix(A.h,B.h,t)*(1 - bend*(mobile ? .02 : .08));
+  const x = mix(A.x,B.x,t)*W - w/2 + (mobile ? 0 : px*18);
+  const top = mix(A.y,B.y,t)*H - h/2 + (mobile ? 0 : py*14 + (reduce ? 0 : Math.sin(time*.8)*6) - bend*36);
+  const op = mix(A.o,B.o,t);
+  lens.style.width = `${w}px`; lens.style.height = `${h}px`; lens.style.opacity = op; lens.style.visibility = op < .01 ? "hidden" : "visible";
+  lens.style.borderRadius = `${mix(A.r,B.r,t) + bend*(mobile ? 40 : 150)}px`;
+  lens.style.transform = `translate3d(${x}px,${top}px,0) perspective(1400px) rotateY(${mobile ? 0 : Math.sign(A.x-B.x)*bend*24 + px*7}deg) rotate(${mix(A.a,B.a,t)}deg) scale(${mix(.9,1,op)})`;
+
+  const weight = {};
+  for (const [j,v] of [[i,1-t],[i+1,t]]) { const n = chapters[j].dataset.scene; weight[n] = (weight[n]||0) + v; }
+  for (const n in scenes) {
+    const o = ease(clamp(((weight[n]||0) - .22)/.7)), s = scenes[n].style;
+    s.visibility = o > .001 ? "visible" : "hidden"; s.opacity = o; s.filter = o < .999 ? `blur(${(1-o)*18}px)` : ""; s.scale = mix(1.14,1,o);
+  }
+  const near = id => clamp(1 - Math.abs(c - idx(id)));
+  if (op > .01) {
+    drawLens(i, t, time, px, py);
+    if (weight.mind) drawMind(clamp((c-1.1)/.9), time);
+    if (weight.edit) drawEdit(near("#brand"), time);
+    if (weight.system) drawSystem(near("#business"), time);
+    if (weight.path) { const s = $("#way"); drawPath(clamp((y + H*.37 - s.offsetTop)/(s.offsetHeight*.62))); }
+    if (weight.voice) drawVoice(clamp(1 - Math.abs(c - (idx("#reel")+1))), time);
+  }
+
+  /* лента кадров едет вместе с прокруткой и чуть дышит */
+  const reel = $("#reel"), rp = (y + H - reel.offsetTop)/(reel.offsetHeight + H);
+  if (rp > -.1 && rp < 1.1) for (const s of strips) {
+    const shift = (rp*s.half*.55 + (reduce ? 0 : time*12)) % s.half;
+    s.s.style.transform = `translate3d(${s.dir < 0 ? -shift : shift - s.half}px,0,0) rotate(${s.dir*-1.6}deg)`;
+    s.imgs.forEach((img,j) => img.style.transform = `scale(1.22) translateX(${Math.sin(rp*5 + j*.8)*7}%)`);
+  }
+
+  /* текст наводится на резкость и мягко уходит */
+  const outLine = mobile ? H*.50 : H*.13, span = H*(mobile ? .11 : .15);
+  for (const b of blocks) {
+    const sy = b.y - y;
+    const enter = b.first ? clamp((now - 150 - b.d*7)/900) : clamp((H*1.02 - sy - b.d*(mobile ? .5 : .7))/span);
+    let leave = clamp((sy + b.h*.5 - outLine + (mobile ? 20 : 60))/(mobile ? 70 : H*.2));
+    if (b.last || (b.first && y < 4)) leave = 1;
+    if (b.free) leave = clamp((sy + b.h - 40)/(H*.18));
+    const e = reduce ? 1 : ease(enter), l = reduce ? 1 : ease(leave), o = e*l;
+    b.el.style.opacity = o;
+    b.el.style.filter = o > .995 ? "" : `blur(${(1-o)*12}px)`;
+    b.el.style.transform = o > .995 ? "" : `translateY(${(1-e)*50 - (1-l)*30}px)`;
+    b.el.style.pointerEvents = o < .2 ? "none" : "";
+  }
+
+  const at = Math.round(c) - idx("#consult");
+  rail.classList.toggle("hide", c < idx("#consult")-.6 || c > idx("#business")+.6);
+  if (at !== active) {
+    active = at; links.forEach((a,j) => a.classList.toggle("on", j === at));
+    const a = links[at]; if (a) { ink.style.left = `${a.offsetLeft}px`; ink.style.width = `${a.offsetWidth}px`; }
+  }
+  const s = (now/1000)|0;
+  $("#tc").textContent = `${String((s/60|0)%60).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;
+
+  slow = mix(slow, dt, .05); frames++;
+  if (frames > 60 && slow > 40) document.documentElement.classList.add("lite");
+  if (!document.documentElement.classList.contains("lite") || frames % 4 === 0) drawBg(c, time, y);
+  requestAnimationFrame(frame);
+}
+
+measure();
+addEventListener("resize", () => { measure(); active = -2; });
+addEventListener("load", measure);
+document.fonts && document.fonts.ready.then(measure);
+document.addEventListener("toggle", () => setTimeout(measure, 600), true);
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
